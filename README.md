@@ -1,0 +1,1 @@
+This repository contains the code of the version of the Calcifier-Alkalinity model used in `Middle Pleistocene Transition as a Phenomenon of Orbitally Enabled Sensitivity to Initial Values' (Verbitsky & Omta, 2026) written in Julia. Technical instructions for running the model code are in the file Instructions.pdf.
